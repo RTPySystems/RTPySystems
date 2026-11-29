@@ -11,7 +11,7 @@
 
 Sou o **RTPySystems**, programador brasileiro e fundador da **[RTCloud](https://rtcloud.com.br)**. Desenvolvo sites, bots, APIs e automações para clientes — da interface às integrações que fazem tudo funcionar.
 
-Trabalho com JavaScript, TypeScript, Python e PHP, escolhendo a tecnologia pelo que o projeto precisa. Gosto de interface bem cuidada, código que dá para manter e aplicação que não depende do meu computador ligado.
+Trabalho com JavaScript, TypeScript, Python, Go e PHP, escolhendo a tecnologia pelo que o projeto precisa. Gosto de interface bem cuidada, código que dá para manter e aplicação que não depende do meu computador ligado.
 
 Na RTCloud, esse trabalho se encontra: desenvolvimento web, automação e hospedagem no mesmo produto. É onde concentro boa parte do que construo e mantenho.
 
@@ -58,7 +58,18 @@ A **RTCloud** é a plataforma que construo e mantenho para colocar projetos no a
 <sub>Resumo das versões 5.0 em diante. Recursos e preços conferidos no site em 06/11/2026. [Changelog completo →](https://rtcloud.com.br/novidades)</sub>
 
 <a id="projetos"></a>
-## Projetos abertos · bases de bots
+## Projetos abertos
+
+Ferramentas oficiais da RTCloud e bases para começar um bot com estrutura, testes e guia de deploy.
+
+### Biblioteca e Action
+
+| Projeto | O que é |
+|:--|:--|
+| **[rtcloud-go](https://github.com/RTPySystems/rtcloud-go)** | Biblioteca oficial em Go para a API pública: aplicações, arquivos, variáveis, snapshots e bancos. [Documentação](https://docs.rtcloud.com.br/sdk-go) · [pkg.go.dev](https://pkg.go.dev/github.com/RTPySystems/rtcloud-go) |
+| **[rtcloud-deploy](https://github.com/RTPySystems/rtcloud-deploy)** | GitHub Action que publica uma versão nova da aplicação a cada push. [Marketplace](https://github.com/marketplace/actions/rtcloud-deploy) · [Documentação](https://docs.rtcloud.com.br/github-action) |
+
+### Bases de bots
 
 Três bases que mantenho para começar com estrutura, comandos e documentação no lugar. Cada repositório explica como configurar, testar e publicar na RTCloud.
 
@@ -103,6 +114,7 @@ A stack muda de projeto para projeto. Estas são as ferramentas entre as quais e
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/javascript.png" alt="JavaScript" height="28"/>
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/typescript.png" alt="TypeScript" height="28"/>
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/python.png" alt="Python" height="28"/>
+  <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/go.png" alt="Go" height="28"/>
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/php.png" alt="PHP" height="28"/>
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/html5.png" alt="HTML5" height="28"/>
   <img src="https://raw.githubusercontent.com/RTPySystems/RTPySystems/main/assets/stack/css3.png" alt="CSS3" height="28"/>
